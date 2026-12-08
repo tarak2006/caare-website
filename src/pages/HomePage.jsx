@@ -149,9 +149,12 @@ export default function HomePage() {
                 <div className="product-panel-head">
                   <div>
                     <span className="product-badge-tag navy">Pharma Engagement AI • medrep360.cc</span>
-                    <h3 className="card-title" style={{ fontSize: '1.55rem', marginTop: '0.65rem' }}>
-                      {PRODUCTS_DATA.medrep360.name}
-                    </h3>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', marginTop: '0.65rem' }}>
+                      <img src={CAARE_ASSETS.medrepLogo} alt="MedRep 360 Logo" style={{ width: '34px', height: '34px', objectFit: 'contain' }} />
+                      <h3 className="card-title" style={{ fontSize: '1.55rem', marginBottom: 0 }}>
+                        {PRODUCTS_DATA.medrep360.name}
+                      </h3>
+                    </div>
                   </div>
                   <a
                     href={PRODUCTS_DATA.medrep360.externalUrl}
@@ -250,7 +253,7 @@ export default function HomePage() {
               <span className="sec-kicker">Solutions</span>
               <h2 className="sec-title">Healthcare Delivery Solutions</h2>
               <p className="sec-desc">
-                Focused care models across rural clinics, senior living, mental health, and connected wearables.
+                Focused care models across rural clinics, senior living, and connected wearables.
               </p>
             </div>
             <Link className="btn-navy-ags" to="/solutions">
@@ -259,10 +262,15 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid-4">
+          <div className="grid-3">
             {SOLUTIONS_LIST.map((sol) => (
               <div className="media-card" key={sol.id}>
-                <img src={sol.image} alt={sol.name} style={{ height: '185px' }} />
+                <img
+                  src={sol.image}
+                  alt={sol.name}
+                  className={sol.id === 'bionn' ? 'img-contain' : ''}
+                  style={{ height: '210px' }}
+                />
                 <div className="media-card-body">
                   <span className="sec-kicker" style={{ marginBottom: '0.25rem' }}>{sol.category}</span>
                   <h3 className="card-title" style={{ fontSize: '1.08rem', marginBottom: '0.4rem' }}>{sol.name}</h3>
@@ -386,7 +394,7 @@ export default function HomePage() {
         <div className="container">
           <div className="sub-hero-grid">
             <div className="hero-photo-frame">
-              <img src={CAARE_ASSETS.communityHW} alt="Caare Community Health Workers" style={{ maxHeight: '360px' }} />
+              <img src={CAARE_ASSETS.communityHWFull} alt="Caare Community Health Workers" style={{ maxHeight: '360px' }} />
             </div>
             <div>
               <span className="sec-kicker">Contact Us</span>

@@ -101,7 +101,7 @@ export function AboutPage() {
 
           <div className="grid-2" style={{ marginTop: '2.5rem' }}>
             <div className="media-card">
-              <img src={CAARE_ASSETS.aboutGraphic} alt="Caare Healthcare Ecosystem" style={{ height: '280px', objectFit: 'contain', background: '#FFFFFF', padding: '1rem' }} />
+              <img className="img-contain" src={CAARE_ASSETS.aboutGraphic} alt="Caare Healthcare Ecosystem" style={{ height: '280px' }} />
               <div className="media-card-body"><strong>Caare Health Ecosystem</strong></div>
             </div>
             <div className="media-card">
@@ -321,7 +321,7 @@ export function ContactPage() {
                 Connect with {CONTACT_INFO.company} for partnerships, Caare Super App deployments, Heart AI, Oral AI, MedRep 360, or clinical support.
               </p>
               <div className="wide-banner" style={{ marginBottom: 0 }}>
-                <img src={CAARE_ASSETS.contactBanner} alt="Contact Caare Healthcare" style={{ maxHeight: '360px', objectFit: 'contain' }} />
+                <img src={CAARE_ASSETS.contactBanner} alt="Contact Caare Healthcare" style={{ maxHeight: '360px', objectFit: 'cover' }} />
               </div>
             </div>
 
@@ -338,7 +338,7 @@ export function ContactPage() {
                     <option>Heart AI</option>
                     <option>Oral AI</option>
                     <option>MedRep 360</option>
-                    <option>Rural Clinics / Elderly Care / Mental Health</option>
+                    <option>Rural Clinics / Elderly Care</option>
                     <option>Bionn Wearable / ABHA ID</option>
                   </select>
                 </div>

@@ -67,7 +67,7 @@ export function SolutionsOverviewPage() {
           <div className="grid-3">
             {SOLUTIONS_LIST.map((sol) => (
               <div className="media-card" key={sol.id}>
-                <img src={sol.image} alt={sol.name} />
+                <img src={sol.image} alt={sol.name} className={sol.id === 'bionn' ? 'img-contain' : ''} />
                 <div className="media-card-body">
                   <span className="sec-kicker" style={{ marginBottom: '0.3rem' }}>{sol.category}</span>
                   <h3 className="card-title">{sol.name}</h3>
@@ -114,9 +114,7 @@ export function RuralClinicsPage() {
             <div className="card"><h3 className="card-title">Specialist Care at Fingertips</h3><p className="card-text">Patients connect remotely with urban specialists via secure telemedicine without long-distance travel.</p></div>
             <div className="card"><h3 className="card-title">Point-of-Care Diagnostics</h3><p className="card-text">Rapid diagnostic devices integrated inside clinics deliver faster test results and informed treatment plans.</p></div>
           </div>
-          <div className="wide-banner" style={{ marginTop: '2.25rem' }}>
-            <img src={CAARE_ASSETS.phygitalDiagram} alt="Caare Phygital Clinic Model" style={{ maxHeight: '420px', objectFit: 'contain', margin: '0 auto', padding: '1rem' }} />
-          </div>
+          <img src={CAARE_ASSETS.phygitalDiagram} alt="Caare Phygital Clinic Model" className="centered-feature-img" />
         </div>
       </section>
 
@@ -195,41 +193,6 @@ export function ElderlyCarePage() {
   );
 }
 
-export function MentalHealthPage() {
-  return (
-    <>
-      <section className="sub-hero">
-        <div className="container">
-          <div className="breadcrumb"><Link to="/">Home</Link> / <Link to="/solutions">Solutions</Link> / <span>Mental Health</span></div>
-          <div className="sub-hero-grid">
-            <div>
-              <span className="sec-kicker">Specialist Connect • Triage Telehealth Model</span>
-              <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Addressing the Rural Mental Health Crisis</h1>
-              <p className="hero-lead">
-                Confidential remote assessment, rapid clinical triage, and stigma-free video consultations connecting rural patients with qualified mental health specialists.
-              </p>
-              <div className="btn-row"><Link className="btn-primary-ags" to="/contact">Connect With Us →</Link></div>
-            </div>
-            <div className="hero-photo-frame"><img src={CAARE_ASSETS.getInvolvedPhoto} alt="Caare Mental Health" style={{ maxHeight: '380px' }} /></div>
-          </div>
-        </div>
-      </section>
-
-      <section className="sec">
-        <div className="container">
-          <div className="wide-banner"><img src={CAARE_ASSETS.mentalHealthBanner} alt="Caare Mental Health Banner" /></div>
-          <div className="grid-2">
-            <div className="card"><h3 className="card-title">01. Comprehensive Assessment &amp; Triage</h3><p className="card-text">Remote evaluation via video, phone, and standardized questionnaires prioritizes urgent needs and creates tailored care plans.</p></div>
-            <div className="card"><h3 className="card-title">02. Expanded Specialist Access</h3><p className="card-text">Connects rural communities directly to urban psychiatrists and counselors for therapy and medication management.</p></div>
-            <div className="card"><h3 className="card-title">03. Stigma Reduction</h3><p className="card-text">Confidential telehealth empowers individuals to seek care privately alongside local community mental health education.</p></div>
-            <div className="card"><h3 className="card-title">04. Cost-Effective &amp; Sustainable</h3><p className="card-text">Reduces infrastructure barriers and prevents severe escalation through continuous follow-up and outcomes tracking.</p></div>
-          </div>
-        </div>
-      </section>
-    </>
-  );
-}
-
 export function BionnPage() {
   return (
     <>
@@ -238,17 +201,80 @@ export function BionnPage() {
           <div className="breadcrumb"><Link to="/">Home</Link> / <Link to="/solutions">Solutions</Link> / <span>Bionn</span></div>
           <div className="sub-hero-grid">
             <div>
-              <span className="sec-kicker">Wearable &amp; AI Biomarker Analytics</span>
-              <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Bionn Smart Health Wearable Band</h1>
+              <span className="sec-kicker">Deepmouli Innovations • bionn.online</span>
+              <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Democratizing Contactless &amp; Wearable Health Monitoring</h1>
               <p className="hero-lead">
-                Combines medical-grade multi-sensor tracking (HR, HRV, BP, SpO₂, ECG, temperature, and motion) with proprietary AI sensor fusion to predict critical biomarkers like HbA1c and cholesterol.
+                Bionn combines multi-sensor fusion (ECG, BP, SpO₂, temperature) with AI-driven biomarker prediction (HbA1c, cholesterol) in a single, affordable wearable — delivering continuous, non-invasive, medical-grade monitoring at a fraction of the cost.
               </p>
               <div className="btn-row">
                 <a className="btn-primary-ags" href={CONTACT_INFO.bionnUrl} target="_blank" rel="noopener noreferrer">Visit bionn.online <ArrowUpRight size={16} /></a>
                 <Link className="btn-secondary-ags" to="/products/heart-ai">See Heart AI →</Link>
               </div>
             </div>
-            <div className="hero-photo-frame"><img src={CAARE_ASSETS.videoVitals} alt="Bionn Biomarker Tracking" style={{ maxHeight: '380px' }} /></div>
+            <div className="hero-photo-frame hero-photo-fit">
+              <img src={CAARE_ASSETS.bionnGraphic} alt="Bionn Wearable Multi-Sensor Fusion & Edge AI Architecture" style={{ maxHeight: '380px', padding: '0.75rem' }} />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="container">
+          <div className="sec-header">
+            <span className="sec-kicker">Pioneering AI-Driven Health Monitoring</span>
+            <h2 className="sec-title">Bridging Clinical Accuracy and Everyday Accessibility</h2>
+            <p className="sec-desc">
+              Unlike episodic tests or unreliable wearables, Bionn is designed by the Caare Healthtech founding team to enable preventive healthcare at scale across urban and rural India.
+            </p>
+          </div>
+          <div className="grid-3">
+            <div className="card">
+              <h3 className="card-title">Proactive Care</h3>
+              <p className="card-text" style={{ marginBottom: 0 }}>Detects early signs of cardiovascular and metabolic risks through continuous multi-sensor fusion and AI biomarker prediction (HbA1c, cholesterol).</p>
+            </div>
+            <div className="card">
+              <h3 className="card-title">Accessible &amp; Offline-Capable</h3>
+              <p className="card-text" style={{ marginBottom: 0 }}>Works seamlessly on low-cost devices and remains offline-capable for rural use, bringing medical-grade monitoring beyond major cities.</p>
+            </div>
+            <div className="card">
+              <h3 className="card-title">Privacy-First Edge AI</h3>
+              <p className="card-text" style={{ marginBottom: 0 }}>Performs on-device AI processing with no raw data transmission, paired with ABDM compliance for seamless EHR interoperability.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec bg-gray">
+        <div className="container">
+          <div className="sec-header">
+            <span className="sec-kicker">Regulatory, IP &amp; Strategic Foundation</span>
+            <h2 className="sec-title">Backed by Patent, MD-13 License &amp; Analog Devices NDA</h2>
+            <p className="sec-desc">
+              Built on proven Caare Healthtech expertise — India’s first rPPG-based contactless vital monitoring and Ayushman Bharat Digital Mission (ABDM) EHR integration.
+            </p>
+          </div>
+          <div className="grid-3">
+            <div className="media-card">
+              <img className="img-contain" src={CAARE_ASSETS.bionnPatent} alt="Provisional Patent - Intellectual Property India" style={{ height: '150px' }} />
+              <div className="media-card-body">
+                <h3 className="card-title" style={{ fontSize: '1.08rem' }}>Provisional Patent</h3>
+                <p className="card-text" style={{ marginBottom: 0 }}>Proprietary multi-sensor fusion and AI biomarker prediction architecture protected by a provisional patent.</p>
+              </div>
+            </div>
+            <div className="media-card">
+              <img className="img-contain" src={CAARE_ASSETS.bionnCdsco} alt="CDSCO MD-13 License" style={{ height: '150px' }} />
+              <div className="media-card-body">
+                <h3 className="card-title" style={{ fontSize: '1.08rem' }}>MD-13 License</h3>
+                <p className="card-text" style={{ marginBottom: 0 }}>Supported by CDSCO MD-13 licensing for medical-grade clinical testing and regulatory compliance.</p>
+              </div>
+            </div>
+            <div className="media-card">
+              <img className="img-contain" src={CAARE_ASSETS.bionnAnalogDevices} alt="Analog Devices NDA" style={{ height: '150px' }} />
+              <div className="media-card-body">
+                <h3 className="card-title" style={{ fontSize: '1.08rem' }}>NDA with Analog Devices</h3>
+                <p className="card-text" style={{ marginBottom: 0 }}>Backed by a Non-Disclosure Agreement (NDA) with Analog Devices for medical-grade sensing hardware.</p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -273,7 +299,7 @@ export function AbhaIdPage() {
                 <a className="btn-primary-ags" href={CONTACT_INFO.appUrl} target="_blank" rel="noopener noreferrer">Open Caare App <ArrowUpRight size={16} /></a>
               </div>
             </div>
-            <div className="hero-photo-frame"><img src={CAARE_ASSETS.abha1} alt="Caare ABHA ID" style={{ maxHeight: '380px', padding: '1rem' }} /></div>
+            <div className="hero-photo-frame hero-photo-fit"><img src={CAARE_ASSETS.abha1} alt="Caare ABHA ID" style={{ maxHeight: '380px', padding: '0.75rem' }} /></div>
           </div>
         </div>
       </section>
@@ -288,7 +314,7 @@ export function AbhaIdPage() {
               { img: CAARE_ASSETS.abha4, title: 'Step 4: Access ABHA Records' },
             ].map((s) => (
               <div className="media-card" key={s.title}>
-                <img src={s.img} alt={s.title} style={{ height: '270px', objectFit: 'contain', background: '#F8FAFC', padding: '0.5rem' }} />
+                <img className="img-contain" src={s.img} alt={s.title} style={{ height: '270px' }} />
                 <div className="media-card-body"><strong style={{ color: 'var(--ags-navy-dark)' }}>{s.title}</strong></div>
               </div>
             ))}

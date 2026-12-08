@@ -3,17 +3,20 @@ export const CAARE_ASSETS = {
   logoWhite: 'https://caare.in/wp-content/uploads/2024/04/logo-white-1.png',
   smartClinicBadge: 'https://caare.in/wp-content/uploads/2025/09/Caare-M123-transparent-150x150.png',
   smartClinicHero: 'https://caare.in/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-09-at-18.41.54_6fac00de-scaled-e1736656612371.jpg',
+  caareAppHero: 'https://caare.in/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-09-at-18.41.54_dcdf690c-scaled.jpg',
   smartClinicExterior: 'https://caare.in/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-09-at-18.54.35_d65f571d.jpg',
   patientFlow: 'https://caare.in/wp-content/uploads/2025/09/patient-flow2-904x1024.png',
   whoWeArePhoto: 'https://caare.in/wp-content/uploads/2024/04/New-website-pic-768x1024.jpg',
   getInvolvedPhoto: 'https://caare.in/wp-content/uploads/2024/04/Hematolgy-Analyzer-in-CLinic.jpg',
   communityHW: 'https://caare.in/wp-content/uploads/elementor/thumbs/Community-HW-qmltdukfqoxqoxsca0ckubym2quwhchcqacp29dhgg.jpeg',
   communityHWFull: 'https://caare.in/wp-content/uploads/2024/04/Community-HW-1.jpeg',
-  videoVitals: 'https://caare.in/wp-content/uploads/2024/08/Video-Vitals.jpg',
+  videoVitals: 'https://faceheart.com/storage/solutions/tabs/01KVW8SSVR5GPVX03E8MTJFBQ8.png',
+  heartAiPhoto: 'https://faceheart.com/storage/solutions/tabs/01KVW8SSVR5GPVX03E8MTJFBQ8.png',
+  heartAiConsult: 'https://caare.in/wp-content/uploads/2024/04/Vellarada-Clinic-Specialist-Consultation.jpg',
   pharmaBanner: 'https://caare.in/wp-content/uploads/2024/04/Pharma.jpg',
-  dentalReport: 'https://caare.in/wp-content/uploads/2024/09/Dental_ai730-791x1024.jpg',
-  dentistryBanner1: 'https://caare.in/wp-content/uploads/2024/04/Dentistry-1.jpg',
+  dentalReport: 'https://caare.in/wp-content/uploads/2024/09/Dental_ai730-scaled.jpg',
   dentistryBanner2: 'https://caare.in/wp-content/uploads/2024/04/Dentistry1.jpg',
+  oralAiClinic: 'https://caare.in/wp-content/uploads/2025/07/Ayushman-Dental-Clinic-1-1024x683.jpg',
   ruralClinicsBanner: 'https://caare.in/wp-content/uploads/2024/04/img52a.png',
   vellaradaAbbott: 'https://caare.in/wp-content/uploads/2024/04/Vellarada-Clinic-Abbott.jpg',
   vellaradaConsult: 'https://caare.in/wp-content/uploads/2024/04/Vellarada-Clinic-Specialist-Consultation.jpg',
@@ -23,13 +26,17 @@ export const CAARE_ASSETS = {
   elderlyBanner: 'https://caare.in/wp-content/uploads/2024/04/Elderly1.jpg',
   elderlyMain: 'https://caare.in/wp-content/uploads/2024/04/1-1.jpg',
   elderlySolution: 'https://caare.in/wp-content/uploads/2024/05/Solution-2.jpg',
-  mentalHealthBanner: 'https://caare.in/wp-content/uploads/2024/08/Mental-Health-1.png',
   contactBanner: 'https://caare.in/wp-content/uploads/2024/04/Contact.jpg',
   aboutGraphic: 'https://caare.in/wp-content/uploads/2024/04/download_image_1712729574861-1-e1712729787738.png',
   abha1: 'https://caare.in/wp-content/uploads/2024/05/ABHA-IDa-1.jpg',
   abha2: 'https://caare.in/wp-content/uploads/2024/05/ABHA-ID-1-1.png',
   abha3: 'https://caare.in/wp-content/uploads/2024/05/ABHA-ID1-1-1.png',
   abha4: 'https://caare.in/wp-content/uploads/2024/05/ABHA-IDa.png',
+  bionnGraphic: 'https://bionn.online/gallery/Bionn%20new%20graphic.png',
+  bionnAnalogDevices: 'https://bionn.online/gallery/Analog_Devices_Logo.svg.png',
+  bionnCdsco: 'https://bionn.online/gallery/cdsco-logo.jpg',
+  bionnPatent: 'https://bionn.online/gallery/Patent%20logo.png',
+  medrepLogo: 'https://medrep360.cc/logo_icon.png',
 };
 
 export const CONTACT_INFO = {
@@ -64,7 +71,7 @@ export const PRODUCTS_DATA = {
       'Unified digital health platform connecting ground camps, primary clinics, specialist teleconsultations, AI screening tools, prescriptions, and ABDM records in one continuous patient timeline.',
     url: 'https://app.caare.in/',
     guideUrl: 'https://app.caare.in/guide',
-    image: CAARE_ASSETS.smartClinicHero,
+    image: 'https://caare.in/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-09-at-18.41.54_dcdf690c-scaled.jpg',
     subProducts: [
       {
         id: 'heart-ai',
@@ -72,8 +79,8 @@ export const PRODUCTS_DATA = {
         badge: 'Sub-Product • Vital Biomarkers',
         route: '/products/heart-ai',
         summary:
-          'AI-powered platform measuring vital biomarkers via video on your smartphone or tablet — perfect for effortless remote health monitoring.',
-        image: CAARE_ASSETS.videoVitals,
+          'AI-powered health data platform measuring vital biomarkers like heart rate and respiratory rate via video on your smartphone or tablet — offering seamless remote health monitoring.',
+        image: 'https://faceheart.com/storage/solutions/tabs/01KVW8SSVR5GPVX03E8MTJFBQ8.png',
       },
       {
         id: 'oral-ai',
@@ -81,8 +88,8 @@ export const PRODUCTS_DATA = {
         badge: 'Sub-Product • Dental Diagnostics',
         route: '/products/oral-ai',
         summary:
-          'Helps dentists and camp technicians diagnose cavities & lesions from smartphone photos in remote areas, improving access to quality dental care.',
-        image: CAARE_ASSETS.dentalReport,
+          'Analyzes smartphone camera images using computer vision to help dentists and camp teams detect cracks, caries, cavities, stains/calculus, gum disease, and ulcers or cancerous lesions.',
+        image: 'https://caare.in/wp-content/uploads/2025/07/Ayushman-Dental-Clinic-1-1024x683.jpg',
       },
     ],
     capabilities: [
@@ -141,31 +148,17 @@ export const SOLUTIONS_LIST = [
     ],
   },
   {
-    id: 'mental-health',
-    name: 'Mental Health',
-    category: 'Specialist Connect',
-    route: '/solutions/mental-health',
-    shortDesc:
-      'Caare Triage Telehealth Model for Addressing the Rural Mental Health Crisis.',
-    image: 'https://caare.in/wp-content/uploads/2024/04/img2-2.jpg',
-    highlights: [
-      'Rapid remote triage and standardized mental health assessment',
-      'Confidential, stigma-free video consultations with psychiatrists & counselors',
-      'Community awareness & local health center integration',
-    ],
-  },
-  {
     id: 'bionn',
     name: 'Bionn',
     category: 'Wearable & Biomarkers',
     route: '/solutions/bionn',
     shortDesc:
-      'Next-generation wearable band combining medical-grade multi-sensor tracking (HR, HRV, BP, SpO₂, ECG, temperature, motion) with AI analytics to predict HbA1c & cholesterol.',
-    image: CAARE_ASSETS.videoVitals,
+      'Bionn combines multi-sensor fusion (ECG, BP, SpO₂, temperature) with AI-driven biomarker prediction (HbA1c, cholesterol) in a single, affordable wearable.',
+    image: 'https://bionn.online/gallery/Bionn%20new%20graphic.png',
     highlights: [
-      '7+ medical-grade physiological sensors in a consumer-friendly wearable',
-      'Proprietary sensor fusion & ML models for stress & biomarker insights',
-      'Seamless data integration into Caare clinical workflows',
+      'Proactive Care: Detects early signs of cardiovascular and metabolic risks',
+      'Accessible: Works on low-cost devices, offline-capable for rural use',
+      'Privacy-First: On-device AI processing with no raw data transmission',
     ],
   },
 ];
@@ -257,7 +250,7 @@ export const NEWS_ARTICLES = [
     title: 'APAC Insider Business Awards 2026: Best AI-Powered Preventive Healthcare Platform – India',
     summary:
       'Caare Healthtech Services Private Limited won the APAC Insider Business Award 2026 for its smartphone-based AI preventive screening stack across cardiovascular, oral, skin, eye, and respiratory health on an ABDM-compliant platform.',
-    image: CAARE_ASSETS.videoVitals,
+    image: CAARE_ASSETS.vellaradaConsult,
     route: '/products/caare-app',
     cta: 'Explore Caare Super App',
     externalUrl: 'https://www.apacinsider.digital/winners/caare-healthtech-services/',

@@ -8,7 +8,6 @@ import {
   AbhaIdPage,
   BionnPage,
   ElderlyCarePage,
-  MentalHealthPage,
   RuralClinicsPage,
   SolutionsOverviewPage,
 } from './pages/SolutionsPages';
@@ -44,7 +43,6 @@ export default function App() {
           <Route path="/solutions" element={<SolutionsOverviewPage />} />
           <Route path="/solutions/rural-clinics" element={<RuralClinicsPage />} />
           <Route path="/solutions/elderly-care" element={<ElderlyCarePage />} />
-          <Route path="/solutions/mental-health" element={<MentalHealthPage />} />
           <Route path="/solutions/bionn" element={<BionnPage />} />
           <Route path="/abha-id" element={<AbhaIdPage />} />
           <Route path="/about" element={<AboutPage />} />

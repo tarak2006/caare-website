@@ -40,7 +40,6 @@ export default function Footer() {
               <li><Link to="/solutions">What We Offer (SaaS)</Link></li>
               <li><Link to="/solutions/rural-clinics">Rural Clinics</Link></li>
               <li><Link to="/solutions/elderly-care">Elderly Care</Link></li>
-              <li><Link to="/solutions/mental-health">Mental Health</Link></li>
               <li><Link to="/solutions/bionn">Bionn Wearable</Link></li>
             </ul>
           </div>
