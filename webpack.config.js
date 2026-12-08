@@ -1,5 +1,18 @@
+const fs = require('fs');
 const path = require('path');
 const HtmlWebpackPlugin = require('html-webpack-plugin');
+
+class CopyPublicPlugin {
+  apply(compiler) {
+    compiler.hooks.afterEmit.tap('CopyPublicPlugin', () => {
+      const publicDir = path.resolve(__dirname, 'public');
+      const distDir = path.resolve(__dirname, 'dist');
+      if (fs.existsSync(publicDir)) {
+        fs.cpSync(publicDir, distDir, { recursive: true });
+      }
+    });
+  }
+}
 
 module.exports = (env, argv) => {
   const isProd = argv.mode === 'production';
@@ -38,11 +51,15 @@ module.exports = (env, argv) => {
       new HtmlWebpackPlugin({
         template: './index.html',
       }),
+      new CopyPublicPlugin(),
     ],
     devServer: {
       historyApiFallback: true,
       hot: true,
       port: 5173,
+      static: {
+        directory: path.resolve(__dirname, 'public'),
+      },
     },
   };
 };
