@@ -79,7 +79,7 @@ export const PRODUCTS_DATA = {
         badge: 'Sub-Product • Vital Biomarkers',
         route: '/products/heart-ai',
         summary:
-          'AI-powered health data platform measuring vital biomarkers like heart rate and respiratory rate via video on your smartphone or tablet — offering seamless remote health monitoring.',
+          'AI-powered health data platform measuring vital biomarkers like heart rate and respiratory rate via video on your smartphone or tablet, offering seamless remote health monitoring.',
         image: 'https://faceheart.com/storage/solutions/tabs/01KVW8SSVR5GPVX03E8MTJFBQ8.png',
       },
       {
@@ -298,13 +298,13 @@ export const NEWS_ARTICLES = [
 ];
 
 export const CLINIC_GALLERY = [
-  { src: CAARE_ASSETS.vellaradaAbbott, title: 'Vellarada Clinic — Kerala' },
-  { src: '/wp-content/uploads/2024/04/WhatsApp-Image-2024-03-02-at-21.06.06_88fca30e-1024x633.jpg', title: 'Chenkal Clinic — Kerala' },
-  { src: '/wp-content/uploads/2024/04/WhatsApp-Image-2022-08-01-at-10.36.28-AM-1-1-1024x462.jpeg', title: 'Kushinagar Clinic — UP' },
-  { src: '/wp-content/uploads/2025/07/WhatsApp-Image-2025-01-09-at-18.54.39_0eaf3973-1024x458.jpg', title: 'Amboori Clinic — Kerala' },
-  { src: '/wp-content/uploads/2025/07/Ayushman-Dental-Clinic-1-1024x683.jpg', title: 'Ayushman Dental Clinic — Jharkhand' },
-  { src: '/wp-content/uploads/2025/07/Vijaya-Medical-768x593.jpg', title: 'VijayA Medical — Madhya Pradesh' },
-  { src: '/wp-content/uploads/2025/07/WhatsApp-Image-2024-12-02-at-19.29.30_1424a848-1024x577.jpg', title: 'Sharma Hospital — Rajasthan' },
+  { src: CAARE_ASSETS.vellaradaAbbott, title: 'Vellarada Clinic, Kerala' },
+  { src: '/wp-content/uploads/2024/04/WhatsApp-Image-2024-03-02-at-21.06.06_88fca30e-1024x633.jpg', title: 'Chenkal Clinic, Kerala' },
+  { src: '/wp-content/uploads/2024/04/WhatsApp-Image-2022-08-01-at-10.36.28-AM-1-1-1024x462.jpeg', title: 'Kushinagar Clinic, UP' },
+  { src: '/wp-content/uploads/2025/07/WhatsApp-Image-2025-01-09-at-18.54.39_0eaf3973-1024x458.jpg', title: 'Amboori Clinic, Kerala' },
+  { src: '/wp-content/uploads/2025/07/Ayushman-Dental-Clinic-1-1024x683.jpg', title: 'Ayushman Dental Clinic, Jharkhand' },
+  { src: '/wp-content/uploads/2025/07/Vijaya-Medical-768x593.jpg', title: 'VijayA Medical, Madhya Pradesh' },
+  { src: '/wp-content/uploads/2025/07/WhatsApp-Image-2024-12-02-at-19.29.30_1424a848-1024x577.jpg', title: 'Sharma Hospital, Rajasthan' },
   { src: CAARE_ASSETS.vellaradaConsult, title: 'Vellarada Specialist Teleconsultation' },
   { src: CAARE_ASSETS.vellaradaClinic, title: 'Vellarada Clinic Primary Care' },
   { src: CAARE_ASSETS.hematology, title: 'Point-of-Care Hematology' },

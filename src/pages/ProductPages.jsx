@@ -73,7 +73,7 @@ export function CaareAppPage() {
           <div className="grid-3">
             <div className="card">
               <h3 className="card-title">10 Role-Based Staff Workflows</h3>
-              <p className="card-text">Super admin, Organisation admin, Camp manager, Registration staff, Clinic front desk, Nurse/dental assistant, Dentist/doctor, Health educator, Monitoring, and Finance — each sees only what their role needs.</p>
+              <p className="card-text">Super admin, Organisation admin, Camp manager, Registration staff, Clinic front desk, Nurse/dental assistant, Dentist/doctor, Health educator, Monitoring, and Finance. Each sees only what their role needs.</p>
             </div>
             <div className="card">
               <h3 className="card-title">Vitals Red Flags &amp; Prescriptions</h3>
@@ -102,7 +102,7 @@ export function HeartAiPage() {
               <span className="sec-kicker">Caare Super App Sub-Product • Video Vitals</span>
               <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Transforming Health Monitoring with AI-Powered Video Technology</h1>
               <p className="hero-lead">
-                Caare Heart AI is a health data platform that leverages advanced artificial intelligence and video technology to measure vital biomarkers effortlessly — offering a seamless way to monitor your health and wellness from anywhere using just your smartphone or tablet.
+                Caare Heart AI is a health data platform that leverages advanced artificial intelligence and video technology to measure vital biomarkers effortlessly, offering a seamless way to monitor your health and wellness from anywhere using just your smartphone or tablet.
               </p>
               <div className="btn-row">
                 <a className="btn-primary-ags" href={CONTACT_INFO.appUrl} target="_blank" rel="noopener noreferrer">Launch Caare App <ArrowUpRight size={16} /></a>
@@ -120,7 +120,7 @@ export function HeartAiPage() {
         <div className="container">
           <div className="sec-header"><span className="sec-kicker">Key Features</span><h2 className="sec-title">Clinical Vital Biomarkers Without Extra Equipment</h2></div>
           <div className="grid-2">
-            <div className="card"><h3 className="card-title">AI-Driven Biomarker Analysis</h3><p className="card-text">Harness the power of AI to measure vital health metrics like heart rate, respiratory rate, and more — all through a simple video on your device.</p></div>
+            <div className="card"><h3 className="card-title">AI-Driven Biomarker Analysis</h3><p className="card-text">Harness the power of AI to measure vital health metrics like heart rate, respiratory rate, and more through a simple video on your device.</p></div>
             <div className="card"><h3 className="card-title">Remote Monitoring Made Easy</h3><p className="card-text">Stay connected to your health with real-time monitoring, no matter where you are. Ideal for maintaining well-being without constant trips to the clinic.</p></div>
             <div className="card"><h3 className="card-title">User-Friendly Interface</h3><p className="card-text">Our intuitive platform makes health monitoring accessible to everyone. With just a few taps, you can check your vitals and track your wellness over time.</p></div>
             <div className="card"><h3 className="card-title">Secure and Private</h3><p className="card-text">Your health data is protected with state-of-the-art security measures and ABDM-aligned privacy standards inside the shared patient record.</p></div>
@@ -168,7 +168,7 @@ export function OralAiPage() {
               <span className="sec-kicker">Caare Super App Sub-Product • Dental Diagnostics</span>
               <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Empowering Dentists with AI-Driven Oral Solutions</h1>
               <p className="hero-lead">
-                Caare Oral AI analyzes smartphone camera images to empower dentists and camp teams in remote areas — delivering AI insights on cavities, gum disease, and oral lesions without costly X-ray equipment.
+                Caare Oral AI analyzes smartphone camera images to empower dentists and camp teams in remote areas, delivering AI insights on cavities, gum disease, and oral lesions without costly X-ray equipment.
               </p>
               <div className="btn-row">
                 <a className="btn-primary-ags" href={CONTACT_INFO.appUrl} target="_blank" rel="noopener noreferrer">Launch Caare App <ArrowUpRight size={16} /></a>
@@ -188,7 +188,7 @@ export function OralAiPage() {
             <span className="sec-kicker">Computer Vision Oral Disease Detection</span>
             <h2 className="sec-title">Precise Cavity &amp; Lesion Marking From Phone Camera Images</h2>
             <p className="sec-desc">
-              Unlike basic classification tools, Caare Oral AI identifies and marks each area of interest — enabling precise tracking over time and specialist consultation across rural camps and dental clinics.
+              Unlike basic classification tools, Caare Oral AI identifies and marks each area of interest, enabling precise tracking over time and specialist consultation across rural camps and dental clinics.
             </p>
           </div>
           <div className="wide-banner">

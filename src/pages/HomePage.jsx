@@ -27,8 +27,8 @@ export default function HomePage() {
                 Connected Care &amp; Clinical AI, <span>Orchestrated</span> to Scale.
               </h1>
               <p className="hero-lead">
-                Caare unites our flagship <strong>Caare Super App</strong> — integrating{' '}
-                <strong>Heart AI</strong> and <strong>Oral AI</strong> — alongside{' '}
+                Caare unites our flagship <strong>Caare Super App</strong> (integrating{' '}
+                <strong>Heart AI</strong> and <strong>Oral AI</strong>) alongside{' '}
                 <strong>MedRep 360</strong> and phygital clinic solutions to deliver specialized healthcare close to home.
               </p>
               <div className="btn-row">
@@ -92,7 +92,7 @@ export default function HomePage() {
             <span className="sec-kicker">Our Products</span>
             <h2 className="sec-title">Enterprise AI Platforms Engineered for Clinics, Camps &amp; Pharma</h2>
             <p className="sec-desc">
-              Built on unified clinical intelligence — pairing our Caare Super App for camp and clinic operations with autonomous physician detailing via MedRep 360.
+              Built on unified clinical intelligence, pairing our Caare Super App for camp and clinic operations with autonomous physician detailing via MedRep 360.
             </p>
           </div>
 
@@ -404,7 +404,7 @@ export default function HomePage() {
               </p>
               <div style={{ margin: '1.25rem 0', padding: '1rem 1.25rem', background: 'var(--bg-gray)', borderRadius: '10px', borderLeft: '4px solid var(--ags-emerald)' }}>
                 <strong style={{ display: 'block', color: 'var(--ags-navy-dark)', marginBottom: '0.2rem' }}>Address</strong>
-                <span style={{ fontSize: '0.88rem' }}>{CONTACT_INFO.company} — {CONTACT_INFO.address}</span>
+                <span style={{ fontSize: '0.88rem' }}>{CONTACT_INFO.company}, {CONTACT_INFO.address}</span>
               </div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', marginBottom: '1.5rem', fontSize: '0.94rem' }}>
                 <div><strong>Phone:</strong> <a href="tel:+918897208298" style={{ color: 'var(--ags-navy)', fontWeight: 700 }}>{CONTACT_INFO.phone}</a></div>

@@ -180,8 +180,8 @@ export default function Navbar() {
         <Link to="/products/medrep-360" onClick={() => setMobileOpen(false)}>Product: MedRep 360</Link>
         <Link to="/solutions" onClick={() => setMobileOpen(false)}>All Solutions</Link>
         {SOLUTIONS_LIST.map((s) => (
-          <Link key={s.id} to={s.route} onClick={() => setMobileOpen(false)}>
-            — {s.name}
+          <Link key={s.id} to={s.route} onClick={() => setMobileOpen(false)} style={{ paddingLeft: '1.25rem' }}>
+            {s.name}
           </Link>
         ))}
         <Link to="/abha-id" onClick={() => setMobileOpen(false)}>ABHA ID</Link>

@@ -148,7 +148,7 @@ export function ElderlyCarePage() {
               <span className="sec-kicker">Geriatric &amp; Senior Living Care</span>
               <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Caare Assisted Telemedicine for Seniors</h1>
               <p className="hero-lead">
-                Delivering specialist geriatric care in familiar settings — improving continuity of care, enabling proactive vital monitoring, and eliminating difficult hospital travel.
+                Delivering specialist geriatric care in familiar settings, improving continuity of care, enabling proactive vital monitoring, and eliminating difficult hospital travel.
               </p>
               <div className="btn-row"><Link className="btn-primary-ags" to="/contact">Schedule Consultation →</Link></div>
             </div>
@@ -170,7 +170,7 @@ export function ElderlyCarePage() {
             <div>
               <span className="sec-kicker">Senior Living Impact</span>
               <h2 className="sec-title">“Seniors favor Caare for its user-friendly interface via health workers and accessible healthcare options.”</h2>
-              <p className="sec-desc">— Abhishek Prasad, Manager, Ashiana Senior Living</p>
+              <p className="sec-desc">Abhishek Prasad, Manager, Ashiana Senior Living</p>
             </div>
           </div>
         </div>
@@ -204,7 +204,7 @@ export function BionnPage() {
               <span className="sec-kicker">Deepmouli Innovations • bionn.online</span>
               <h1 className="hero-h1" style={{ fontSize: 'clamp(2rem,3.5vw,2.9rem)' }}>Democratizing Contactless &amp; Wearable Health Monitoring</h1>
               <p className="hero-lead">
-                Bionn combines multi-sensor fusion (ECG, BP, SpO₂, temperature) with AI-driven biomarker prediction (HbA1c, cholesterol) in a single, affordable wearable — delivering continuous, non-invasive, medical-grade monitoring at a fraction of the cost.
+                Bionn combines multi-sensor fusion (ECG, BP, SpO₂, temperature) with AI-driven biomarker prediction (HbA1c, cholesterol) in a single, affordable wearable, delivering continuous, non-invasive, medical-grade monitoring at a fraction of the cost.
               </p>
               <div className="btn-row">
                 <a className="btn-primary-ags" href={CONTACT_INFO.bionnUrl} target="_blank" rel="noopener noreferrer">Visit bionn.online <ArrowUpRight size={16} /></a>
@@ -250,7 +250,7 @@ export function BionnPage() {
             <span className="sec-kicker">Regulatory, IP &amp; Strategic Foundation</span>
             <h2 className="sec-title">Backed by Patent, MD-13 License &amp; Analog Devices NDA</h2>
             <p className="sec-desc">
-              Built on proven Caare Healthtech expertise — India’s first rPPG-based contactless vital monitoring and Ayushman Bharat Digital Mission (ABDM) EHR integration.
+              Built on proven Caare Healthtech expertise, including India’s first rPPG-based contactless vital monitoring and Ayushman Bharat Digital Mission (ABDM) EHR integration.
             </p>
           </div>
           <div className="grid-3">
